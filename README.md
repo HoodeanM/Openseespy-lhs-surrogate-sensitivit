@@ -19,16 +19,12 @@ This standalone benchmark mirrors the computational pipeline used in large-scale
 ![Surrogate and Sensitivity](results/surrogate_and_sensitivity.png)
 
 ## Quick Start
+```python
+from model_opensees import ColumnSample, run_column_analysis
 
-```bash
-pip install -r requirements.txt
-python model_opensees.py
-python run_lhs_surrogate.py
-```
-
-Run automated verification tests:
-```bash
-pytest -v
+sample = ColumnSample(height_m=6.5, diameter_m=1.05, fc_mpa=35.0, fy_mpa=450.0, rho_l=0.018, pgv_ms=0.65, tp_s=1.25)
+res = run_column_analysis(sample)
+print(f"T1={res['T1_s']:.2f}s | Peak Drift={res['peak_drift_pct']:.2f}% | Energy={res['hysteretic_energy_kj']:.1f} kJ")
 ```
 
 ## Related Publications
