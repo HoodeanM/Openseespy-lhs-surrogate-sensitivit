@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "OpenSeesPy + Latin Hypercube Sampling + Lasso Surrogate & Sensitivity Workflow"
+message: "If you use this workflow in your research, please cite this repository alongside the associated journal articles."
+type: software
+authors:
+  - given-names: Hoodean
+    family-names: Malekzadeh
+    orcid: "https://orcid.org/0000-0001-6873-640X"
+    affiliation: "International Institute of Earthquake Engineering and Seismology (IIEES)"
+repository-code: "https://github.com/HoodeanM/openseespy-lhs-surrogate-sensitivity"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-26"
+keywords:
+  - OpenSeesPy
+  - nonlinear-fem
+  - latin-hypercube-sampling
+  - surrogate-modeling
+  - sensitivity-analysis
+  - lasso-regression
