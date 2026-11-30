@@ -10,7 +10,6 @@ This standalone benchmark mirrors the computational pipeline used in large-scale
 2. **Design of Experiments (`run_lhs_surrogate.py`):** Samples 50 structural/hazard configurations via `scipy.stats.qmc.LatinHypercube` across 7 parameters ($H$, $D$, $f'_c$, $f_y$, $\rho_l$, $PGV$, $T_p$) and logs peak drift, cumulative hysteretic energy, and residual drift to `results/lhs_dataset.csv`.
 3. **Surrogate & Sensitivity Modeling:** Fits standardized 5-fold cross-validated `LassoCV` log-linear surrogates to quantify out-of-sample accuracy ($R^2$) and parameter sensitivities.
 
-## Results
 
 ## Results
 
