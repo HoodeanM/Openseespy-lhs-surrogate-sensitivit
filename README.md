@@ -12,11 +12,11 @@ This standalone benchmark mirrors the computational pipeline used in large-scale
 
 ## Results
 
-### Nonlinear Hysteresis & Cumulative Hysteretic Energy
-![Hysteresis and Energy](results/hysteresis_and_energy.png)
+## Results
 
-### 5-Fold CV Lasso Surrogate & Standardized Parameter Sensitivities
-![Surrogate and Sensitivity](results/surrogate_and_sensitivity.png)
+The numerical results are undergoing further
+verification, including energy-balance assessment
+and surrogate-model validation.
 
 ## Quick Start
 ```python
